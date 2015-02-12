@@ -26,12 +26,12 @@ use for certain purposes (e.g. only in education), are not allowed.</li>
 Civic data usually gets the spot light at events like this (which is great! and needed!). However, if Greenville County's content or [SC Trails](http://sctrails.net) aren't your thing, fear not! there's loads more available.
 
 Here are few data source options that aren't civic in nature:
-* comics.org -- DB dump is openly licensed (no API, though...)
-* openlibrary.org -- openly licensed book content with an API & data dumps
-* hypothes.is/api/ -- (mostly) Public Domain comments, tagging, and conversations about URLs from all over the web.
-* creativecommons.org -- here's the rabbit hole! Links lead to all kinds of fabulous data sources
-* archive.org -- check the licensing stuff, but lots of it is Creative Commons licensed
-* commoncrawl.org -- curious about building something like Google? Have a Petabyte disk you can bring on Saturday?
+* http://comics.org -- DB dump is openly licensed (no API, though...)
+* http://openlibrary.org -- openly licensed book content with an API & data dumps
+* http://hypothes.is/api/ -- (mostly) Public Domain comments, tagging, and conversations about URLs from all over the web.
+* http://creativecommons.org -- here's the rabbit hole! Links lead to all kinds of fabulous data sources
+* http://archive.org -- check the licensing stuff, but lots of it is Creative Commons licensed
+* http://commoncrawl.org -- curious about building something like Google? Have a Petabyte disk you can bring on Saturday?
 
 Loads of other sources abound. We'll discuss some of them, find any local ones we can find, and (very likely) send emails to local content owners in government (and elsewhere) about opening their data for more awesome uses than they've currently imagined!
 
