@@ -1,0 +1,40 @@
+# Welcome to the Open[Upstate] Data Day 2015 wiki!
+
+Give the [2014 wiki](https://github.com/OpenUpstate/OpenDataDay2014/wiki) a look if you're curious about what's gone on before.
+
+### Open Data
+
+According to the [Open Data Handbook](http://opendatahandbook.org/en/what-is-open-data/), Open Data is:
+
+<ul>
+<li><strong>Availability and Access:</strong> the data must be available as a whole
+and at no more than a reasonable reproduction cost, preferably by
+downloading over the internet. The data must also be available in a
+convenient and modifiable form.</li>
+<li><strong>Reuse and Redistribution:</strong> the data must be provided under terms
+that permit reuse and redistribution including the intermixing with
+other datasets.</li>
+<li><strong>Universal Participation:</strong> everyone must be able to use, reuse and
+redistribute - there should be no discrimination against fields of
+endeavour or against persons or groups. For example, ‘non-commercial’
+restrictions that would prevent ‘commercial’ use, or restrictions of
+use for certain purposes (e.g. only in education), are not allowed.</li>
+</ul>
+
+### Data Source Options
+
+Civic data usually gets the spot light at events like this (which is great! and needed!). However, if Greenville County's content or [SC Trails](http://sctrails.net) aren't your thing, fear not! there's loads more available.
+
+Here are few data source options that aren't civic in nature:
+* comics.org -- DB dump is openly licensed (no API, though...)
+* openlibrary.org -- openly licensed book content with an API & data dumps
+* hypothes.is/api/ -- (mostly) Public Domain comments, tagging, and conversations about URLs from all over the web.
+* creativecommons.org -- here's the rabbit hole! Links lead to all kinds of fabulous data sources
+* archive.org -- check the licensing stuff, but lots of it is Creative Commons licensed
+* commoncrawl.org -- curious about building something like Google? Have a Petabyte disk you can bring on Saturday?
+
+Loads of other sources abound. We'll discuss some of them, find any local ones we can find, and (very likely) send emails to local content owners in government (and elsewhere) about opening their data for more awesome uses than they've currently imagined!
+
+### App Ideas
+
+Got any? :smiley_cat: 
