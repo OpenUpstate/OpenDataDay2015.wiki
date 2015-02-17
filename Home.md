@@ -33,6 +33,8 @@ Here are few data source options that aren't civic in nature:
 * http://archive.org -- check the licensing stuff, but lots of it is Creative Commons licensed
 * http://commoncrawl.org -- curious about building something like Google? Have a Petabyte disk you can bring on Saturday?
 * http://www.openstreetmap.org -- "OpenStreetMap is a map of the world, created by people like you and free to use under an open license."
+* http://www.data.gov
+* https://nycopendata.socrata.com
 
 Loads of other sources abound. We'll discuss some of them, find any local ones we can find, and (very likely) send emails to local content owners in government (and elsewhere) about opening their data for more awesome uses than they've currently imagined!
 
