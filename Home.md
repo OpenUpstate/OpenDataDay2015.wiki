@@ -41,3 +41,12 @@ Loads of other sources abound. We'll discuss some of them, find any local ones w
 ### App Ideas
 
 Got any? :smiley_cat: 
+
+* Finish [SC Trails](http://sctrails.net) screen scraping project (possibly via kimonolabs.com or import.io because new hotness)
+  * get in touch with SC Trails about opening that content (for real!)
+  * contact other local orgs about openly licensing trail / hiking data
+* http://comics.org/ collection app
+* http://openlibrary.org/ collection app
+* Note taking / review app for use with either of the above
+  * As a (comic) book reader, I want to be able to share my thoughts / inspirations about the book as I read it.
+* http://archive.org/ video game collection browser / offline (if possible) gaming "console"
