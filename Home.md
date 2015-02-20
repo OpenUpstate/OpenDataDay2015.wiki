@@ -50,3 +50,4 @@ Got any? :smiley_cat:
 * Note taking / review app for use with either of the above
   * As a (comic) book reader, I want to be able to share my thoughts / inspirations about the book as I read it.
 * http://archive.org/ video game collection browser / offline (if possible) gaming "console"
+* Continue Work on [Greenville Open API for Tech Organizations and Events](https://github.com/codeforgreenville/UpstateEvents/issues/17), a [CfG](codeforgreenville.org) project
