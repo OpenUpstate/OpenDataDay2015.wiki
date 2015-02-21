@@ -53,4 +53,4 @@ Got any? :smiley_cat:
 * Continue Work on [Greenville Open API for Tech Organizations and Events](https://github.com/codeforgreenville/UpstateEvents/issues/17), a [CfG](codeforgreenville.org) project
 
 More links:
-* https://www.google.com/maps/d/u/0/edit?mid=zb33lA0lekoE.kwPGd8aWi_zk&msa=0
+* [Greenville, SC Bike Parking](https://www.google.com/maps/d/u/0/edit?mid=zb33lA0lekoE.kwPGd8aWi_zk&msa=0)
