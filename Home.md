@@ -51,3 +51,6 @@ Got any? :smiley_cat:
   * As a (comic) book reader, I want to be able to share my thoughts / inspirations about the book as I read it.
 * http://archive.org/ video game collection browser / offline (if possible) gaming "console"
 * Continue Work on [Greenville Open API for Tech Organizations and Events](https://github.com/codeforgreenville/UpstateEvents/issues/17), a [CfG](codeforgreenville.org) project
+
+More links:
+* https://www.google.com/maps/d/u/0/edit?mid=zb33lA0lekoE.kwPGd8aWi_zk&msa=0
